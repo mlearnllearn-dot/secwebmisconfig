@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+httpx
+openai==0.28.0
+python-multipart
